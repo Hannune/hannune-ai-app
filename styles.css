@@ -986,8 +986,11 @@ section,
 
 /* ── 2asy Section ─────────────────────────── */
 
-.section-2asy {
+.section-offerings {
     background-color: #fff;
+}
+.section-2asy {
+    background-color: var(--color-light);
 }
 
 .section-intro-secondary {
@@ -1845,6 +1848,61 @@ section,
     font-size: 0.95rem;
     color: var(--color-accent);
     line-height: 1.5;
+}
+
+/* About section */
+.about-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 580px;
+    margin-bottom: 0.75rem;
+}
+.about-metric-num {
+    font-size: 3rem;
+    font-weight: 700;
+    font-style: italic;
+    color: #C8960C;
+    line-height: 1;
+    margin-bottom: 0.4rem;
+}
+.about-metric-label {
+    font-size: 0.9rem;
+    color: var(--color-accent);
+    line-height: 1.4;
+}
+.about-entity-types {
+    font-size: 0.78rem;
+    color: var(--color-accent);
+    opacity: 0.65;
+    margin: 0.75rem 0 2rem;
+    letter-spacing: 0.01em;
+}
+.about-rel-box {
+    background: var(--color-dark);
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    max-width: 680px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+.about-rel-line {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--color-light);
+    margin: 0;
+}
+.about-rel-type {
+    color: #C8960C;
+    font-weight: 700;
+}
+@media (max-width: 640px) {
+    .about-metrics { grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .about-metric-num { font-size: 2.25rem; }
+    .about-rel-box { padding: 1rem; }
+    .about-rel-line { font-size: 0.75rem; }
 }
 
 /* FAQ grid */
