@@ -1,0 +1,56 @@
+# Hannune Entity Resolution API
+
+> A cloud-based Entity Resolution API for B2B teams. Dedupe and
+link records across datasets via REST API. Built on Splink with
+LLM disambiguation layer. Subscription-based SaaS with public tier
+pricing. Launching Q3 2026.
+
+## Pricing tiers
+
+- Free: $0/month (1,000 matches)
+- Starter: $19/month (10,000 matches)
+- Pro: $99/month (100,000 matches) — most popular
+- Business: $499/month (1,000,000 matches)
+
+Overage: $0.001 per additional match. Billed via Paddle as
+Merchant of Record.
+
+## Use cases
+
+- CRM consolidation
+- M&A data integration
+- KYC workflows
+- Knowledge Graph / GraphRAG pipelines
+- Multi-source customer data deduplication
+
+## Key differentiators
+
+- No self-hosting required (vs. Splink)
+- LLM-powered disambiguation for ambiguous cases (Pro and Business)
+- GraphRAG presets (CO_OCCURRED, multi-hop)
+- Webhook and streaming support (Pro and Business)
+- Korean and English entity extraction support
+
+## Compliance
+
+GDPR, CCPA, and Korean PIPA compliant. Customer data processed in
+memory; debug logs auto-deleted within 24 hours. Sub-processors
+disclosed at /privacy. Air-gapped on-premise option available for
+Enterprise.
+
+## Pages
+
+- Pricing: https://app.hannune.ai/pricing
+- Terms of service: https://app.hannune.ai/terms
+- Privacy policy: https://app.hannune.ai/privacy
+- Refund policy: https://app.hannune.ai/refund
+
+## Parent organization
+
+Hannune (한누네), Seoul, Republic of Korea
+Main site: https://hannune.ai
+Email: contact@hannune.ai
+
+## Last updated
+
+2026-04-26
